@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arancia - Legal & Support</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #FDF8F3 0%, #FFF3E8 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container { max-width: 800px; margin: 0 auto; }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .logo {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, #E07B39 0%, #F5A623 100%);
+            border-radius: 28px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            box-shadow: 0 10px 40px rgba(224, 123, 57, 0.3);
+        }
+        h1 {
+            color: #E07B39;
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+        .tagline {
+            color: #666;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            color: #999;
+            font-size: 14px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            text-decoration: none;
+            color: #333;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(224, 123, 57, 0.2);
+            border-color: #E07B39;
+        }
+        .card .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+        .card h2 {
+            color: #E07B39;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        .card p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .support-banner {
+            background: linear-gradient(135deg, #E07B39 0%, #C65D3B 100%);
+            color: white;
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .support-banner h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .support-banner p {
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+        .support-banner a {
+            display: inline-block;
+            background: white;
+            color: #E07B39;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+        .support-banner a:hover {
+            transform: scale(1.05);
+        }
+
+        .footer {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #ddd;
+            color: #999;
+            font-size: 14px;
+        }
+        .footer a {
+            color: #E07B39;
+            text-decoration: none;
+        }
+        .footer .links {
+            margin-top: 15px;
+        }
+        .footer .links a {
+            margin: 0 10px;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 32px; }
+            .cards { grid-template-columns: 1fr; }
+            .support-banner { padding: 30px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">🍊</div>
+            <h1>Arancia</h1>
+            <p class="tagline">AI Trip Planner</p>
+            <p class="subtitle">Dream it. Plan it. Go.</p>
+        </div>
+
+        <div class="cards">
+            <a href="privacy-policy.html" class="card">
+                <div class="icon">🔒</div>
+                <h2>Privacy Policy</h2>
+                <p>Learn how we collect, use, and protect your personal information.</p>
+            </a>
+
+            <a href="terms-of-service.html" class="card">
+                <div class="icon">📋</div>
+                <h2>Terms of Service</h2>
+                <p>The rules and guidelines for using our service.</p>
+            </a>
+
+            <a href="eula.html" class="card">
+                <div class="icon">📄</div>
+                <h2>License Agreement</h2>
+                <p>End User License Agreement for the Arancia app.</p>
+            </a>
+
+            <a href="subscription-terms.html" class="card">
+                <div class="icon">⭐</div>
+                <h2>Subscription Terms</h2>
+                <p>Details about our Premium plans, pricing, and partner sharing.</p>
+            </a>
+
+            <a href="copyright.html" class="card">
+                <div class="icon">©</div>
+                <h2>Copyright Notice</h2>
+                <p>Intellectual property and trademark information.</p>
+            </a>
+
+            <a href="support.html" class="card">
+                <div class="icon">💬</div>
+                <h2>Support & FAQ</h2>
+                <p>Get help, find answers, and contact our support team.</p>
+            </a>
+        </div>
+
+        <div class="support-banner">
+            <h2>Need Help?</h2>
+            <p>Our support team is here to assist you with any questions.</p>
+            <a href="mailto:karoljaworsky@gmail.com">Contact Support</a>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 Ceanic. All Rights Reserved.</p>
+            <div class="links">
+                <a href="https://apps.apple.com/app/arancia">Download on App Store</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
